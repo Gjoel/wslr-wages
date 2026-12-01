@@ -17,3 +17,16 @@ Each step below is ticked and committed as it happens. Names, hours and pay are 
 | ⬜ | Xero draft pay run made |  |  |
 | ⬜ | Posted in Xero (Joel) |  |  |
 
+## Week ending Tue 1 Dec 2026
+
+| | Step | When | Note |
+|---|---|---|---|
+| ✅ | Bundy + rosters pulled | Wed 02 Dec 08:19 | 443 punches, 63 comments, housekeeping + kitchen + reception + shop rosters, RMS read |
+| ⬜ | Rules run, questions listed |  |  |
+| ⬜ | Xero preview checked |  |  |
+| ⬜ | Wages workbook filled |  |  |
+| ⬜ | Questions answered |  |  |
+| ⬜ | Approved by Joel |  |  |
+| ⬜ | Xero draft pay run made |  |  |
+| ⬜ | Posted in Xero (Joel) |  |  |
+
