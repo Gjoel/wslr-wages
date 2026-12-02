@@ -27,6 +27,6 @@ Each step below is ticked and committed as it happens. Names, hours and pay are 
 | ✅ | Wages workbook filled | Wed 02 Dec 10:07 | tab 01/12/2026 + Wages review (11 questions) |
 | ⬜ | Questions answered |  |  |
 | ✅ | Approved by Joel | Wed 02 Dec 11:08 | approved in the dashboard |
-| ⬜ | Xero draft pay run made |  |  |
+| ✅ | Xero draft pay run made | Wed 02 Dec 11:08 | 59 of 64 payslips filled, 5 need a super line or fund |
 | ⬜ | Posted in Xero (Joel) |  |  |
 
