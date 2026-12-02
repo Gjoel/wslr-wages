@@ -4,6 +4,19 @@ The private, passcode-locked wages page: **https://gjoel.github.io/wslr-wages/**
 
 Each step below is ticked and committed as it happens. Names, hours and pay are only inside the locked page.
 
+## Week ending Tue 8 Dec 2026
+
+| | Step | When | Note |
+|---|---|---|---|
+| ✅ | Bundy + rosters pulled | Thu 03 Dec 08:48 | 84 punches, 9 comments, to 2026-12-02, housekeeping+kitchen+reception+shop rosters |
+| ⬜ | Rules run, questions listed |  |  |
+| ⬜ | Xero preview checked |  |  |
+| ⬜ | Wages workbook filled |  |  |
+| ⬜ | Questions answered |  |  |
+| ⬜ | Approved by Joel |  |  |
+| ⬜ | Xero draft pay run made |  |  |
+| ⬜ | Posted in Xero (Joel) |  |  |
+
 ## Week ending Tue 1 Dec 2026 (PRACTICE: Sept data)
 
 | | Step | When | Note |
