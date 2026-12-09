@@ -10,7 +10,7 @@ Each step below is ticked and committed as it happens. Names, hours and pay are 
 |---|---|---|---|
 | ✅ | Bundy + rosters pulled | Thu 10 Dec 09:32 | 49 punches, 8 comments, to 2026-12-09, all rosters |
 | ✅ | Rules run, questions listed | Thu 10 Dec 09:32 | 28 people, 3 questions, to 2026-12-09 |
-| ⬜ | Xero preview checked |  |  |
+| ✅ | Xero preview checked | Thu 10 Dec 09:32 | 30 payslips mapped, 0 problems |
 | ⬜ | Wages workbook filled |  |  |
 | ⬜ | Questions answered |  |  |
 | ⬜ | Approved by Joel |  |  |
