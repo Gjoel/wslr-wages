@@ -8,7 +8,7 @@ Each step below is ticked and committed as it happens. Names, hours and pay are 
 
 | | Step | When | Note |
 |---|---|---|---|
-| ✅ | Bundy + rosters pulled | Tue 22 Dec 08:20 | 361 punches, 38 comments, to 2026-12-21, hk+kitchen+reception+shop rosters |
+| ✅ | Bundy + rosters pulled | Wed 23 Dec 08:17 | 437 punches, 45 comments, to 2026-12-22, housekeeping + kitchen + reception + shop rosters, RMS read |
 | ✅ | Rules run, questions listed | Tue 22 Dec 08:20 | 59 people, 15 questions, to 2026-12-21 |
 | ✅ | Xero preview checked | Tue 22 Dec 08:21 | 60 payslips mapped, 2 problems |
 | ✅ | Wages workbook filled | Tue 22 Dec 08:21 | tab 22/12/2026 + Wages review (15 questions) |
